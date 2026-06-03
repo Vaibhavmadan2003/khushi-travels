@@ -52,7 +52,7 @@ const FloatingButtons = () => {
       {/* Call Button */}
       <div className="fixed bottom-24 right-6 z-50">
         <a
-          href="tel:9637777197"
+          href="tel:+919637777197"
           className="group relative"
         >
           <div className="bg-blue-600 hover:bg-blue-700 text-white p-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-110">
@@ -63,7 +63,7 @@ const FloatingButtons = () => {
           
           {/* Tooltip */}
           <div className="absolute right-full mr-3 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white px-3 py-2 rounded-lg text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-            Call: 96377 77197
+            Call: +91 96377 77197
             <div className="absolute left-full top-1/2 transform -translate-y-1/2 border-4 border-transparent border-l-gray-800"></div>
           </div>
         </a>

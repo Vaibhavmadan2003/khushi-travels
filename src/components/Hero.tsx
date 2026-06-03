@@ -67,10 +67,10 @@ const Hero = () => {
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4">
               <a
-                href="tel:9637777197"
+                href="tel:+919637777197"
                 className="bg-blue-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-700 transition-all duration-300 transform hover:-translate-y-1 shadow-lg hover:shadow-xl text-center"
               >
-                📞 Call: 96377 77197
+                📞 Call: +91 96377 77197
               </a>
               <a
                 href="https://wa.me/919637777197"

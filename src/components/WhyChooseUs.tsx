@@ -112,7 +112,7 @@ const WhyChooseUs = () => {
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
-                  href="tel:9637777197"
+                  href="tel:+919637777197"
                   className="bg-white text-blue-600 px-8 py-3 rounded-full font-bold hover:bg-gray-100 transition-colors text-center"
                 >
                   📞 Call Now
